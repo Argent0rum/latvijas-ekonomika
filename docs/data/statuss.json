@@ -1,15 +1,15 @@
 {
- "generets": "2026-12-03 05:15 UTC",
+ "generets": "2026-12-04 06:04 UTC",
  "raditaji": [
   {
    "id": "ikp_pieaugums_cet",
    "ok": true,
-   "punkti": 427,
+   "punkti": 428,
    "jaunakais": {
     "EE": "2026-Q3",
     "EU27_2020": "2026-Q3",
     "LT": "2026-Q3",
-    "LV": "2026-Q2"
+    "LV": "2026-Q3"
    }
   },
   {
@@ -244,20 +244,20 @@
   {
    "id": "rupnieciba",
    "ok": true,
-   "punkti": 1260,
+   "punkti": 1261,
    "jaunakais": {
     "EE": "2026-09",
     "EU27_2020": "2026-09",
-    "LT": "2026-09",
+    "LT": "2026-10",
     "LV": "2026-09"
    }
   },
   {
    "id": "mazumtirdznieciba",
    "ok": true,
-   "punkti": 1262,
+   "punkti": 1263,
    "jaunakais": {
-    "EE": "2026-09",
+    "EE": "2026-10",
     "EU27_2020": "2026-09",
     "LT": "2026-10",
     "LV": "2026-10"
