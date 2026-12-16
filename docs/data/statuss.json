@@ -1,5 +1,5 @@
 {
- "generets": "2026-12-12 20:53 UTC",
+ "generets": "2026-12-16 01:21 UTC",
  "raditaji": [
   {
    "id": "ikp_pieaugums_cet",
@@ -244,10 +244,10 @@
   {
    "id": "rupnieciba",
    "ok": true,
-   "punkti": 1263,
+   "punkti": 1264,
    "jaunakais": {
     "EE": "2026-10",
-    "EU27_2020": "2026-09",
+    "EU27_2020": "2026-10",
     "LT": "2026-10",
     "LV": "2026-10"
    }
